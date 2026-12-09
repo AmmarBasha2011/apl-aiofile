@@ -3,7 +3,7 @@
  "package": "aiofile",
  "version": "1.0.0",
  "title": "مكتبة aiofile للغة APL",
- "description": "مكتبة aiofile للغة APL. كلمات عربية للغة APL تلف حزمة aiofile.",
+ "description": "عمليات الملفات غير المتزامنة بأسماء عربية: فتح الملفات وقراءتها وكتابتها.",
  "entry": "aiofile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
