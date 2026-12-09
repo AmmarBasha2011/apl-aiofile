@@ -1,20 +1,20 @@
 {
-  "name": "aiofile",
-  "package": "aiofile",
-  "version": "1.0.0",
-  "title": "مكتبة aiofile — مكتبة aiofile للغة APL للغة APL",
-  "description": "مكتبة aiofile للغة APL. كلمات عربية للغة APL تلف حزمة aiofile.",
-  "entry": "aiofile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiofile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiofile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiofile"
+ "name": "aiofile",
+ "package": "aiofile",
+ "version": "1.0.0",
+ "title": "مكتبة aiofile للغة APL",
+ "description": "مكتبة aiofile للغة APL. كلمات عربية للغة APL تلف حزمة aiofile.",
+ "entry": "aiofile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiofile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiofile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiofile"
 }
